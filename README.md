@@ -30,6 +30,20 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory public
 
 Open one project from the directory. Open http://127.0.0.1:8000/ in a browser. 
 
+### Public destinations checked December 3, 2026
+
+On December 3, 2026, signed-out requests to the main-domain Plant Doctor, Greenhouse, Vape God and Green Light Pay pages and the former Replit Reclaim endpoint returned 404. The entries below use the available public editions. [Start a plant assessment](https://potify-launch-room.wile-e-coyot.chatgpt.site/plant-doctor#doctor-workbench) to try the separate interactive Launch Room guide.
+
+| Destination | First action |
+| --- | --- |
+| Plant Doctor · worked example | Compare two fictional observations for the same yellow leaf. |
+| Greenhouse · public reference | Read how a sample quest awards Seeds. |
+| Vape God · browser game | Start a practice round in the browser. |
+| First Cycle edition | Open the free reading and listening edition. |
+| Green Light Pay · simulation | Inspect a fictional payment and receipt. |
+| Project Reclaim | Read how the scan works before connecting a wallet. |
+| Official shop | Browse the product catalog. |
+
 ### Developer entry points
 
 The public directory is accompanied by original website router, account screens, Greenhouse and community components, portal integration code and selected database schemas. Its public preview runs without a database. Explore `public/`, `reference/`, `src/`, `tests/` in the full tree.

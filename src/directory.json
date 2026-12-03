@@ -1,30 +1,37 @@
 [
   {
-    "name": "Plant Doctor",
-    "url": "https://potifywebsite.com/plant-doctor"
+    "name": "Plant Doctor · worked example",
+    "url": "https://github.com/jonathanbabec5-hash/potify-plant-doctor#try-the-moisture-example",
+    "first_action": "Compare two fictional observations for the same yellow leaf."
   },
   {
-    "name": "The Greenhouse",
-    "url": "https://potifywebsite.com/greenhouse"
+    "name": "Greenhouse · public reference",
+    "url": "https://github.com/jonathanbabec5-hash/potify-holder-hub",
+    "first_action": "Read how a sample quest awards Seeds."
   },
   {
-    "name": "Vape God",
-    "url": "https://potifywebsite.com/vape-god/"
+    "name": "Vape God · browser game",
+    "url": "https://potify-launch-room.wile-e-coyot.chatgpt.site/vape-god/",
+    "first_action": "Start a practice round in the browser."
   },
   {
     "name": "First Cycle edition",
-    "url": "https://potify-first-cycle.wile-e-coyot.chatgpt.site/#edition"
+    "url": "https://potify-first-cycle.wile-e-coyot.chatgpt.site/#edition",
+    "first_action": "Open the free reading and listening edition."
   },
   {
-    "name": "Green Light Pay",
-    "url": "https://potifywebsite.com/green-light-pay"
+    "name": "Green Light Pay · simulation",
+    "url": "https://github.com/jonathanbabec5-hash/potify-green-light-pay",
+    "first_action": "Inspect a fictional payment and receipt."
   },
   {
     "name": "Project Reclaim",
-    "url": "https://potify-project-reclaim.replit.app/"
+    "url": "https://potify-reclaim.wile-e-coyot.chatgpt.site",
+    "first_action": "Read how the scan works before connecting a wallet."
   },
   {
     "name": "Official shop",
-    "url": "https://potify-project.printify.me/"
+    "url": "https://potify-project.printify.me/",
+    "first_action": "Browse the product catalog."
   }
 ]
