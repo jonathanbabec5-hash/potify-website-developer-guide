@@ -9,5 +9,7 @@ test('each distinct approved destination is present in the portable page',()=>{
   for(const entry of entries){
     assert.equal(new URL(entry.url).protocol,'https:');
     assert.ok(html.includes(entry.url));
+    assert.ok(entry.first_action.trim());
+    assert.ok(html.includes(entry.first_action));
   }
 });
